@@ -1,0 +1,61 @@
+/* background */
+window {
+    background-image: url("/tmp/gtklock-bg.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: #000000;
+}
+
+/* centre */
+#window-box {
+    margin: 0;
+}
+
+/* clock */
+#clock-label {
+    font-family: monospace;
+    font-size: 48px;
+    font-weight: bold;
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 24px;
+}
+
+/* hide gtk text and unlock button */
+#input-label,
+#unlock-button {
+    opacity: 0;
+    min-width: 0;
+    min-height: 0;
+    padding: 0;
+    margin: 0;
+}
+
+/* password */
+#input-field {
+    font-family: monospace;
+    font-size: 20px;
+    color: #ffffff;
+    caret-color: #ffffff;
+    background-color: rgba(0, 0, 0, 0.45);
+    border: none;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.6);
+    border-radius: 0;
+    padding: 8px 16px;
+    min-width: 260px;
+    box-shadow: none;
+}
+
+/* highlight underline */
+#input-field:focus {
+    border-bottom: 2px solid #ffffff;
+    background-color: rgba(0, 0, 0, 0.65);
+}
+
+/* error message styling */
+#error-label {
+    font-family: monospace;
+    font-size: 14px;
+    color: #ff5555;
+    margin-top: 10px;
+}
